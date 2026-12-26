@@ -1,0 +1,6 @@
+{
+  "name": "PrintDesk CSC",
+  "description": "QR scan instant file upload, automatic photo cleanup, PDF auto-print, and 4x6 multi-passport photo sheet studio for CSC centers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
